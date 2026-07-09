@@ -384,3 +384,7 @@ MIT © 2026 SQLGenie. See [LICENSE](LICENSE) for details.
   Made with 🧞 and Python<br>
   <sub>Because writing SQL from scratch is so 2000s.</sub>
 </p>
+---
+*If you find this useful, please consider giving it a star ⭐ — it helps others discover it too!*
+
+*Thank you for your support! 🙏*
